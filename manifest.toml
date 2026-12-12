@@ -5,7 +5,7 @@ name = "Firefly III"
 description.en = "Self-hosted financial manager"
 description.fr = "Gestionnaire de finances personnelles"
 
-version = "6.7.15~ynh1"
+version = "6.7.17~ynh1"
 
 maintainers = []
 
@@ -55,8 +55,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/firefly-iii/firefly-iii/releases/download/v6.7.15/FireflyIII-v6.7.15.zip"
-        sha256 = "3b33c2162b488bc71034abff89d052abc3443d8870e95d8c7fb362a5347edcd1"
+        url = "https://github.com/firefly-iii/firefly-iii/releases/download/v6.7.17/FireflyIII-v6.7.17.zip"
+        sha256 = "ab37d8ac4536f856b53c20ad6d12c7f0e7ff38fa419213e75b161141f2535c49"
         in_subdir = false
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset = "^FireflyIII-v.*.zip$"
